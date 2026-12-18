@@ -1,5 +1,5 @@
 import React, { useContext } from 'react'
-import { ThemeContext } from '../../reducer'
+import { ThemeContext } from '../../../reducer'
 import './product.css'
 
 const Product = ({img, link}) => {

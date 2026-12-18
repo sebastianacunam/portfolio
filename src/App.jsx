@@ -1,25 +1,39 @@
-import { useContext } from "react";
-import About from "./components/about/about";
-import Contact from "./components/contact/Contact";
-import Intro from "./components/intro/intro";
-import ProductList from "./components/productList/productList";
-import Toggle from "./components/toggle/Toggle";
-import { ThemeContext } from "./reducer";
+import { useEffect, useState } from "react";
+import LegacyPortfolio from "./legacy/LegacyPortfolio";
+import Portfolio from "./portfolio/Portfolio";
 
+const normalizePath = (pathname) => {
+  const clean = pathname.replace(/\/+$/, "");
+  return clean === "" ? "/" : clean;
+};
 
 const App = () => {
+  const [path, setPath] = useState(() =>
+    normalizePath(window.location.pathname)
+  );
 
-  const theme = useContext(ThemeContext)
-  const darkModeOn = theme.state.darkMode
-  
+  useEffect(() => {
+    const handlePopState = () => {
+      setPath(normalizePath(window.location.pathname));
+    };
+    window.addEventListener("popstate", handlePopState);
+    return () => window.removeEventListener("popstate", handlePopState);
+  }, []);
 
-  return <div style={{backgroundColor: darkModeOn ? "#333" : "white", color: darkModeOn && "white"}}>
-    <Toggle />
-    <Intro />
-    <About />
-    <ProductList />
-    <Contact />
-    </div>;
+  const navigateTo = (targetPath) => {
+    const normalized = normalizePath(targetPath);
+    if (normalized !== path) {
+      window.history.pushState({}, "", normalized);
+      setPath(normalized);
+      window.scrollTo(0, 0);
+    }
+  };
+
+  if (path === "/v1") {
+    return <LegacyPortfolio onNavigateHome={() => navigateTo("/")} />;
+  }
+
+  return <Portfolio />;
 };
 
 export default App;

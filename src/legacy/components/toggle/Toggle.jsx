@@ -1,8 +1,8 @@
 import React, { useContext } from 'react';
 import './toggle.css';
-import sun from '../../img/sun.png';
-import moon from '../../img/moon.png';
-import { ThemeContext } from '../../reducer'
+import sun from '../../../img/sun.png';
+import moon from '../../../img/moon.png';
+import { ThemeContext } from '../../../reducer'
 
 const Toggle = () => {
 

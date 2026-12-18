@@ -1,11 +1,11 @@
 import React, { useContext, useRef, useState } from 'react';
 import './contact.css';
-import linkedin from '../../img/linkedin.png';
-import email from '../../img/mail.png';
-import pointer from '../../img/pointer.png';
+import linkedin from '../../../img/linkedin.png';
+import email from '../../../img/mail.png';
+import pointer from '../../../img/pointer.png';
 import emailjs from '@emailjs/browser';
-import github from '../../img/github.png';
-import { ThemeContext } from '../../reducer';
+import github from '../../../img/github.png';
+import { ThemeContext } from '../../../reducer';
 
 const Contact = () => {
 
@@ -13,7 +13,7 @@ const Contact = () => {
 
     function validate (input){
         let errors = {};
-        const correctEmail = "[a-z0-9]+@[a-z]+\.[a-z]{2,3}"
+        const correctEmail = /[a-z0-9]+@[a-z]+\.[a-z]{2,3}/
 
         if(!input.user_name){
             errors.user_name = "This field is required"

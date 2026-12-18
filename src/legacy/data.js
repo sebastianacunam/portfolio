@@ -1,10 +1,10 @@
-import picountries from './img/picountries.png'
-import pifood from './img/pifood.png'
-import devforge from './img/dev-forge.png'
-import citadina from './img/citadina.png'
-import prix from './img/prix.png'
-import hbs from './img/hbs.png'
-import eggTimer from './img/eggTimerImg.png'
+import picountries from '../img/picountries.png'
+import pifood from '../img/pifood.png'
+import devforge from '../img/dev-forge.png'
+import citadina from '../img/citadina.png'
+import prix from '../img/prix.png'
+import hbs from '../img/hbs.png'
+import eggTimer from '../img/eggTimerImg.png'
 
 export const products = [
     // {
