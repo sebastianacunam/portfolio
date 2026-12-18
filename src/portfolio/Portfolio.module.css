@@ -731,6 +731,14 @@
     display: none;
   }
 
+  .themeLabel {
+    display: none;
+  }
+
+  .themeIconBtn {
+    padding: 6px 8px;
+  }
+
   .heroCard {
     padding: 24px;
   }

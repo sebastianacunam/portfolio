@@ -2,7 +2,6 @@ import picountries from '../img/picountries.png'
 import pifood from '../img/pifood.png'
 import devforge from '../img/dev-forge.png'
 import citadina from '../img/citadina.png'
-import prix from '../img/prix.png'
 import hbs from '../img/hbs.png'
 import eggTimer from '../img/eggTimerImg.png'
 
@@ -24,8 +23,8 @@ export const products = [
     },
     {
         id: 2,
-        img: prix,
-        link: "https://prixparts.com/"
+        img: pifood,
+        link: "https://pi-food-sebastianacunam.vercel.app/"
     },
     {
         id: 3,
@@ -34,21 +33,16 @@ export const products = [
     },
     {
         id: 4,
-        img: pifood,
-        link: "https://pi-food-sebastianacunam.vercel.app/"
-    },
-    {
-        id: 5,
         img: picountries,
         link: "https://pi-countries-sebastianacunam.vercel.app/"
     },
     {
-        id: 6,
+        id: 5,
         img: hbs,
         link: "https://highbreedseeds.com/"
     },
     {
-        id: 7,
+        id: 6,
         img: eggTimer,
         link: "https://egg-timer-mu.vercel.app/"
     }

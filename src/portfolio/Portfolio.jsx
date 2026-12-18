@@ -72,19 +72,19 @@ const Portfolio = () => {
                 className={styles.iconBtn}
                 aria-label="Cambiar idioma"
               >
-                <span className={styles.mono}>
-                  {lang === "es" ? "ES / en" : "EN / es"}
-                </span>
+                <span>{lang === "es" ? "Español" : "English"}</span>
               </button>
 
               <button
                 type="button"
                 onClick={toggleTheme}
-                className={styles.iconBtn}
+                className={`${styles.iconBtn} ${styles.themeIconBtn}`}
                 aria-label="Cambiar tema"
               >
-                <span>{darkModeOn ? "☀" : "🌙"}</span>
-                <span>{darkModeOn ? t.nav.lightLabel : t.nav.darkLabel}</span>
+                <span aria-hidden="true">{darkModeOn ? "☀" : "🌙"}</span>
+                <span className={styles.themeLabel}>
+                  {darkModeOn ? t.nav.lightLabel : t.nav.darkLabel}
+                </span>
               </button>
 
               <a
@@ -173,7 +173,7 @@ const Portfolio = () => {
           <span>
             © {new Date().getFullYear()} Sebastián Acuña · {t.footer.builtWith}
           </span>
-          <span className={styles.mono}>sebastianacunam.com</span>
+          <span className={styles.mono}>sebastianacunam</span>
         </footer>
       </div>
     </div>

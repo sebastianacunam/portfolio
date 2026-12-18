@@ -79,14 +79,14 @@ export const content = {
           tech: ["React", "Redux", "CSS Modules"],
         },
         {
-          id: "prixparts",
-          name: "PrixParts",
-          tag: "Comercial",
-          domain: "prixparts.com",
-          url: "https://prixparts.com/",
+          id: "pi-food",
+          name: "Pi-Food",
+          tag: "Personal",
+          domain: "pi-food-sebastianacunam.vercel.app",
+          url: "https://pi-food-sebastianacunam.vercel.app/",
           description:
-            "Plataforma comercial con catálogo técnico de filtros, búsqueda por vehículo/equivalencias y presencia digital optimizada.",
-          tech: ["Web App", "Frontend", "Responsive"],
+            "Aplicación web para explorar y descubrir recetas, con una experiencia interactiva centrada en gastronomía.",
+          tech: ["Web App", "Gastronomía", "Responsive"],
         },
         {
           id: "hbs",
@@ -203,14 +203,14 @@ export const content = {
           tech: ["React", "Redux", "CSS Modules"],
         },
         {
-          id: "prixparts",
-          name: "PrixParts",
-          tag: "Commercial",
-          domain: "prixparts.com",
-          url: "https://prixparts.com/",
+          id: "pi-food",
+          name: "Pi-Food",
+          tag: "Personal",
+          domain: "pi-food-sebastianacunam.vercel.app",
+          url: "https://pi-food-sebastianacunam.vercel.app/",
           description:
-            "Commercial web platform featuring a technical filter catalog, vehicle/cross-reference search, and responsive layout.",
-          tech: ["Web App", "Frontend", "Responsive"],
+            "A web app to explore and discover recipes, with an interactive experience focused on food and cooking.",
+          tech: ["Web App", "Food", "Responsive"],
         },
         {
           id: "hbs",
